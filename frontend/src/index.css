@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light mode */
+    --bg: 248 250 252;
+    --card: 255 255 255;
+    
+    /* Inverted Slate Scale for Light Mode */
+    --slate-50: 15 23 42;
+    --slate-100: 30 41 59;
+    --slate-200: 51 65 85;
+    --slate-300: 71 85 105;
+    --slate-400: 100 116 139;
+    --slate-500: 148 163 184;
+    --slate-600: 203 213 225;
+    --slate-700: 226 232 240;
+    --slate-800: 241 245 249;
+    --slate-900: 248 250 252;
+  }
+
+  .dark {
+    /* Dark mode */
+    --bg: 15 23 42;
+    --card: 30 41 59;
+    
+    /* Normal Slate Scale for Dark Mode */
+    --slate-50: 248 250 252;
+    --slate-100: 241 245 249;
+    --slate-200: 226 232 240;
+    --slate-300: 203 213 225;
+    --slate-400: 148 163 184;
+    --slate-500: 100 116 139;
+    --slate-600: 71 85 105;
+    --slate-700: 51 65 85;
+    --slate-800: 30 41 59;
+    --slate-900: 15 23 42;
+  }
+
+  body {
+    @apply bg-background text-slate-100 min-h-screen antialiased transition-colors duration-200;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-card/80 backdrop-blur-md border border-slate-700/50 rounded-2xl shadow-lg transition-colors duration-200;
+  }
+}
+
+/* React Flow custom styles for theme */
+.react-flow__panel {
+  @apply bg-card/90 backdrop-blur-sm border border-slate-700 rounded-lg text-slate-200 transition-colors duration-200;
+}
+.react-flow__controls-button {
+  @apply bg-card border-slate-700 fill-slate-200 hover:bg-slate-700 transition-colors duration-200;
+}
+.react-flow__minimap {
+  @apply bg-card border-slate-700 rounded-lg transition-colors duration-200;
+}
+.react-flow__minimap-mask {
+  fill: rgb(var(--bg));
+  opacity: 0.7;
+}
