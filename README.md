@@ -145,14 +145,12 @@ This project is licensed under the MIT License.
 
 ---
 
-## 👨‍💻 Author
+## 👥 Team
 
-**Gangesh Chopra**
-
-B.Tech Mathematics & Computing  
-Delhi Technological University (DTU)
-
-GitHub: https://github.com/Gangesh2007
+| Name | Institution |
+|------|-------------|
+| **Gangesh Chopra** | B.Tech Mathematics & Computing, Delhi Technological University (DTU), Class of 2028 |
+| **Laksh Kumar** | B.Tech Mathematics & Computing, Netaji Subhas University of Technology (NSUT), Class of 2028 |
 
 ---
 
